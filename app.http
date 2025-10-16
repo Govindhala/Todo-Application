@@ -1,0 +1,68 @@
+###
+GET http://localhost:3000/todos/?status=TO%20DO
+
+
+
+GET http://localhost:3000/todos/?priority=LOW
+
+
+
+GET http://localhost:3000/todos/?priority=MEDIUM&status=IN%20PROGESS
+
+
+
+GET http://localhost:3000/todos/?search_q=Play
+
+
+s
+
+GET http://localhost:3000/todos/3/
+
+###
+
+
+
+POST http://localhost:3000/todos/
+Content-Type: application/json
+Authorization: Bearer your_access_token
+{
+  "todo": "Java script",
+  "priority": "MEDIUM",
+  "status": "DONE"
+}
+###
+
+
+
+PUT http://localhost:3000/todos/3/
+Content-Type: application/json
+Authorization: Bearer your_access_token
+{
+  "status": "DONE"
+}
+
+
+
+
+PUT http://localhost:3000/todos/4/
+Content-Type: application/json
+Authorization: Bearer your_access_token
+{
+  "priority": "HIGH"
+}
+
+
+
+
+
+PUT http://localhost:3000/todos/2/
+Content-Type: application/json
+Authorization: Bearer your_access_token
+{
+  "todo": "Some task"
+}
+
+
+
+
+DELETE http://localhost:3000/todos/9/
